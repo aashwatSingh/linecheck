@@ -7,6 +7,8 @@ passes, routes the question to a person.
 
 The report is at [aashwatsingh.github.io/linecheck](https://aashwatsingh.github.io/linecheck/).
 
+![LineCheck rejecting a wrong answer: a list of checks, with the wrong form and wrong lines marked](.github/images/screenshot.jpg)
+
 ## Why
 
 Rivet's [TaxBench](https://www.rivet.tax/taxbench) found that in data retrieval, the best model it tested is right
@@ -107,3 +109,5 @@ reduced motion, and the page works the same without it.
 text message. It is a screenshot of the page's own background with the title set over it.
 
 Every client, number and document here is synthetic. Nothing here is tax advice.
+
+Built with [Claude Code](https://claude.com/claude-code).
